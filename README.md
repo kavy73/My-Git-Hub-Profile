@@ -19,4 +19,4 @@ If you're looking for a curious, dedicated, and technology-driven young talent w
 
 **Interested in working together?**<br>
 
-Feel free to reach out:<br><a href="mailto:hi@itskavypanchal@gmail.com"><img src="https://img.shields.io/badge/Gmail-d5d5d5?style=for-the-badge&logo=gmail&logoColor=0A0209" alt="email of Anmol i.e.   hi@anmolbaranwal.com" /></a>
+Feel free to reach out:<br><a href="mailto:@itskavypanchal@gmail.com"><img src="https://img.shields.io/badge/Gmail-d5d5d5?style=for-the-badge&logo=gmail&logoColor=0A0209" alt="email of Anmol i.e.   hi@anmolbaranwal.com" /></a>
