@@ -13,7 +13,7 @@
 <li>- Entrepreneurship: Building technology-based businesses and exploring freelancing.</li>
 <li> Personal growth: Learning new skills, reading, discipline, and exploring the world.</li></ul>
 <hr>
-  ### Looking for Young Talent?
+## Looking for Young Talent?
 
 If you're looking for a curious, dedicated, and technology-driven young talent who is eager to learn, contribute, and grow with your organization, I'd love to connect. I'm interested in gaining real-world experience, working on meaningful projects, and bringing fresh perspectives to challenges. I'm always open to opportunities for collaboration, internships, research, and mentorship.
 
