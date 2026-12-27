@@ -6,148 +6,363 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Kavy | My Portfolio</title>
+    <title>Kavy | Developer Portfolio</title>
 
-    <meta name="description" content="Kavy's personal portfolio. Exploring programming, AI, Machine Learning and technology.">
+    <meta name="description"
+        content="Kavy's portfolio — Student, programmer and technology enthusiast exploring AI, Machine Learning and software development.">
 
     <link rel="stylesheet" href="assets/css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
 </head>
 
 <body>
 
-    <main class="container-lg">
+    <!-- Navigation -->
 
-        <!-- Introduction -->
+    <nav class="navbar">
+        <div class="nav-container">
 
-        <header>
+            <a href="#" class="logo">KAVY<span>.</span></a>
 
-            <h1>Hi, I'm Kavy!</h1>
+            <div class="nav-links">
+                <a href="#about">About</a>
+                <a href="#interests">Interests</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
 
-            <img src="Untitled.png"
-                 alt="My Portfolio Banner"
-                 class="hero-banner">
+        </div>
+    </nav>
 
-            <p>
-                I'm a student and technology enthusiast passionate
-                about programming, Artificial Intelligence and
-                Machine Learning.
-            </p>
+
+    <main>
+
+        <!-- Hero Section -->
+
+        <header class="hero container">
+
+            <div class="hero-content">
+
+                <span class="eyebrow">STUDENT · DEVELOPER · TECHNOLOGY ENTHUSIAST</span>
+
+                <h1>
+                    Hi, I'm <span>Kavy.</span><br>
+                    I love building things with technology.
+                </h1>
+
+                <p>
+                    I'm a student exploring programming, Artificial Intelligence
+                    and Machine Learning. I enjoy learning new skills,
+                    experimenting with ideas and building projects
+                    that solve real-world problems.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn primary-btn">Explore My Work</a>
+                    <a href="#contact" class="btn secondary-btn">Get in Touch</a>
+                </div>
+
+            </div>
+
+            <div class="hero-image">
+                <img src="Untitled.png" alt="Kavy's portfolio banner">
+            </div>
 
         </header>
 
 
-        <!-- About Me -->
+        <!-- About -->
 
-        <section id="about">
+        <section id="about" class="section container">
 
-            <h2>About Me</h2>
+            <div class="section-heading">
+                <span class="eyebrow">INTRODUCTION</span>
+                <h2>About Me</h2>
+            </div>
 
-            <p>
-                I enjoy exploring new technologies, learning new
-                skills and building creative projects. I'm always
-                curious and interested in turning ideas into reality.
-            </p>
+            <div class="about-content">
+
+                <p>
+                    I'm a student with a strong interest in technology,
+                    computer science and innovation. I enjoy understanding
+                    how things work and exploring how technology can
+                    be used to create useful solutions.
+                </p>
+
+                <p>
+                    My current journey involves learning programming,
+                    developing websites and exploring the foundations
+                    of Artificial Intelligence and Machine Learning.
+                    I believe in continuous learning and practical experience.
+                </p>
+
+            </div>
 
         </section>
 
 
         <!-- Interests -->
 
-        <section id="interests">
+        <section id="interests" class="section container">
 
-            <h2>My Interests</h2>
+            <div class="section-heading">
+                <span class="eyebrow">WHAT I EXPLORE</span>
+                <h2>Areas of Interest</h2>
+                <p>Some fields that inspire my learning and curiosity.</p>
+            </div>
 
-            <article>
-                <h3>Technology</h3>
-                <p>Python, C++, HTML, CSS, AI and Machine Learning.</p>
-            </article>
+            <div class="card-grid">
 
-            <article>
-                <h3>Scientific Research</h3>
-                <p>Scientific research and international competitions like ISEF.</p>
-            </article>
+                <article class="info-card">
+                    <span class="card-number">01</span>
+                    <h3>Programming & Development</h3>
+                    <p>
+                        Exploring Python, C++, HTML, CSS and
+                        software development.
+                    </p>
+                </article>
 
-            <article>
-                <h3>Entrepreneurship</h3>
-                <p>Technology-based businesses and freelancing.</p>
-            </article>
+                <article class="info-card">
+                    <span class="card-number">02</span>
+                    <h3>AI & Machine Learning</h3>
+                    <p>
+                        Learning about intelligent systems,
+                        machine learning and emerging technologies.
+                    </p>
+                </article>
 
-            <article>
-                <h3>Personal Growth</h3>
-                <p>Learning new skills, reading and exploring the world.</p>
-            </article>
+                <article class="info-card">
+                    <span class="card-number">03</span>
+                    <h3>Scientific Research</h3>
+                    <p>
+                        Exploring scientific ideas, research
+                        opportunities and competitions like ISEF.
+                    </p>
+                </article>
+
+                <article class="info-card">
+                    <span class="card-number">04</span>
+                    <h3>Entrepreneurship</h3>
+                    <p>
+                        Interested in technology-based businesses,
+                        innovation and creative problem-solving.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- Skills -->
+
+        <section id="skills" class="section container">
+
+            <div class="section-heading">
+                <span class="eyebrow">MY TOOLKIT</span>
+                <h2>Skills & Technologies</h2>
+                <p>Technologies I'm learning and exploring.</p>
+            </div>
+
+            <div class="skills-list">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>Python</span>
+                <span>C++</span>
+                <span>GitHub</span>
+                <span>VS Code</span>
+                <span>Artificial Intelligence</span>
+                <span>Machine Learning</span>
+            </div>
 
         </section>
 
 
         <!-- Current Focus -->
 
-        <section id="focus">
+        <section id="focus" class="focus-section">
 
-            <h2>Currently Learning</h2>
+            <div class="container focus-content">
 
-            <p>
-                I'm currently developing my programming skills,
-                learning Python and web development, and exploring
-                the fundamentals of AI and Machine Learning.
-            </p>
+                <div>
+                    <span class="eyebrow">CURRENTLY WORKING ON</span>
+                    <h2>Learning. Building. Improving.</h2>
+                </div>
+
+                <p>
+                    Currently focusing on Python, web development
+                    and strengthening my programming fundamentals
+                    while exploring the world of AI and Machine Learning.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- Projects -->
+
+        <section id="projects" class="section container">
+
+            <div class="section-heading">
+                <span class="eyebrow">WHAT I'M BUILDING</span>
+                <h2>Featured Projects</h2>
+                <p>A collection of my learning projects and experiments.</p>
+            </div>
+
+            <div class="project-grid">
+
+                <article class="project-card">
+
+                    <div class="project-top">
+                        <span class="project-label">WEB DEVELOPMENT</span>
+                        <span class="project-icon">↗</span>
+                    </div>
+
+                    <h3>Personal Portfolio</h3>
+
+                    <p>
+                        A personal website built using HTML and CSS
+                        to showcase my interests, learning journey
+                        and projects.
+                    </p>
+
+                    <div class="project-tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                    </div>
+
+                </article>
+
+                <article class="project-card">
+
+                    <div class="project-top">
+                        <span class="project-label">WEB DEVELOPMENT</span>
+                        <span class="project-icon">↗</span>
+                    </div>
+
+                    <h3>Syllabus Tracker</h3>
+
+                    <p>
+                        A simple project designed to organize
+                        academic chapters and track learning progress.
+                    </p>
+
+                    <div class="project-tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+
+                </article>
+
+                <article class="project-card upcoming">
+
+                    <div class="project-top">
+                        <span class="project-label">COMING SOON</span>
+                        <span class="project-icon">+</span>
+                    </div>
+
+                    <h3>Python & AI Projects</h3>
+
+                    <p>
+                        Exploring Python programming and developing
+                        beginner-friendly projects in Artificial
+                        Intelligence and Machine Learning.
+                    </p>
+
+                    <div class="project-tags">
+                        <span>Python</span>
+                        <span>AI / ML</span>
+                    </div>
+
+                </article>
+
+            </div>
 
         </section>
 
 
         <!-- Collaboration -->
 
-        <section id="collaboration">
+        <section id="collaboration" class="section container">
 
-            <h2>Let's Work Together</h2>
+            <div class="collab-box">
 
-            <p>
-                I'm interested in collaborating with students,
-                developers and organizations on meaningful
-                technology projects.
-            </p>
+                <span class="eyebrow">OPEN TO OPPORTUNITIES</span>
 
-            <p>
-                I'm open to project collaborations, internships,
-                research opportunities and mentorship.
-            </p>
+                <h2>Let's Build Something Meaningful.</h2>
+
+                <p>
+                    I'm interested in connecting with students,
+                    developers and technology enthusiasts who enjoy
+                    learning, sharing ideas and building meaningful projects.
+                </p>
+
+                <p>
+                    Open to project collaborations, research discussions,
+                    mentorship and suitable learning opportunities.
+                </p>
+
+                <a href="#contact" class="btn primary-btn">
+                    Let's Connect
+                </a>
+
+            </div>
 
         </section>
 
 
         <!-- Contact -->
 
-        <section id="contact">
+        <section id="contact" class="section container">
 
-            <h2>Get in Touch</h2>
+            <div class="contact-content">
 
-            <p>
-                Have an interesting idea or collaboration opportunity?
-                Feel free to contact me.
-            </p>
+                <span class="eyebrow">CONTACT</span>
 
-            <a href="mailto:itskavypanchal@gmail.com">
-                Contact Me
-            </a>
+                <h2>Have an idea? Let's talk.</h2>
 
-            <p>
-                Email: itskavypanchal@gmail.com
-            </p>
+                <p>
+                    Whether it's a project, a technical discussion
+                    or an interesting opportunity, feel free to reach out.
+                </p>
+
+                <a href="mailto:itskavypanchal@gmail.com" class="email-link">
+                    itskavypanchal@gmail.com ↗
+                </a>
+
+            </div>
 
         </section>
 
+    </main>
 
-        <!-- Footer -->
 
-        <footer>
+    <!-- Footer -->
+
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+            <a href="#" class="logo">KAVY<span>.</span></a>
 
             <p>Designed and built by Kavy.</p>
 
             <p>Learning. Building. Exploring.</p>
 
-        </footer>
+            <p class="copyright">
+                © 2026 Kavy. All rights reserved.
+            </p>
 
-    </main>
+        </div>
+
+    </footer>
 
 </body>
 </html>
